@@ -9,9 +9,8 @@ const options = {
       version: '1.0.0',
       description: 'A simple Express API',
       contact: {
-        name: 'Your Name',
-        email: 'your@email.com',
-        url: 'https://yourwebsite.com'
+        name: 'Nyiko',
+        url: 'http://nyikoportfolio.vercel.app'
       },
       license: {
         name: 'MIT',
@@ -80,7 +79,7 @@ const options = {
     },
     security: [{ bearerAuth: [] }]
   },
-  apis: ['./api/routes/*.js'], // Path to your route files
+  apis: ['./api/routes/*.js'], 
 };
 
 const specs = swaggerJsdoc(options);
