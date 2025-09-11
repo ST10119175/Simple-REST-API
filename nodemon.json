@@ -1,8 +1,0 @@
-{
-    "env":
-    {
-        "NODE_ENV": "development",
-        "MONGODB_URI": "mongodb://localhost:27017/myapp",
-        "MONGO_ATLAS_URI": "mongodb+srv://nyikonms:Y0c1UBDcHGjdJnYr@cluster0.k8vbgw4.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
-    }
-}
