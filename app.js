@@ -5,6 +5,9 @@ const morgarn = require('morgan');
 const bodyParser = require('body-parser');
 const mongoose = require('mongoose');
 
+const { swaggerUi, specs } = require('./swagger');
+
+
 
 const productRoutes = require('./api/routes/products');
 const ordersRoutes = require('./api/routes/orders');
@@ -22,6 +25,12 @@ app.use(morgarn('dev'));
 app.use(bodyParser.urlencoded({ extended: false }));
 app.use(bodyParser.json());
 app.use('/uploads', express.static('uploads')); // Serve static files from the 'uploads' directory
+
+app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(specs));
+
+app.listen(3000, () => {
+  console.log('Server running on port 3000');
+});
 
 app.use((req, res, next) => {
     res.header("Access-Control-Allow-Origin", "*");
